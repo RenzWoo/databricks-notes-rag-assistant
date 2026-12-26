@@ -1,0 +1,10 @@
+command: ['npm', 'run', 'start']
+env:
+  - name: LAKEBASE_ENDPOINT
+    valueFrom: postgres
+  - name: DATABRICKS_ENDPOINT
+    valueFrom: llm_endpoint
+  - name: DATABRICKS_EMBEDDING_ENDPOINT
+    valueFrom: embedding_endpoint
+  - name: DISABLE_REMOTE_SERVING
+    value: 'true'

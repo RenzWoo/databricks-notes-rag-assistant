@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+client/dist/
+*.tsbuildinfo
+
+# Environment files (keep the documented template)
+.env
+.env.*
+!.env.example
+
+# Databricks and local test artifacts
+.databricks/
+.smoke-test/
+test-results/
+playwright-report/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Auto-generated types (endpoint-specific, varies per developer)
+shared/appkit-types/
+
+# Local tooling and OS files
+.aider*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
